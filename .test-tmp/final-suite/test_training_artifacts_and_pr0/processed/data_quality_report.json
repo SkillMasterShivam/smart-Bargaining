@@ -1,0 +1,19 @@
+{
+  "source": "Corporacion Favorita Grocery Sales Forecasting",
+  "selection_method": "first distinct perishable store-item series in stable source row order",
+  "row_count": 60,
+  "date_range": {
+    "start": "2017-01-01",
+    "end": "2017-03-01"
+  },
+  "selected_series_count": 1,
+  "requested_max_series": 1,
+  "missing_values_handled": {
+    "unit_sales_missing_rows_excluded": 0,
+    "required_field_rows_excluded": 0,
+    "onpromotion_missing_values_filled_false": 0,
+    "missing_item_metadata_filled": 0
+  },
+  "exclusions": "non-perishable items, rows outside requested dates, and rows missing date/store/item/unit_sales",
+  "output_format": "csv"
+}

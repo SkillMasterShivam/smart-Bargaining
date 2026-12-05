@@ -1,0 +1,17 @@
+{
+  "features": [
+    "lag_1_sales",
+    "lag_7_sales",
+    "rolling_7_day_mean_sales",
+    "rolling_28_day_mean_sales",
+    "day_of_week",
+    "month",
+    "weekend_flag",
+    "promotion_flag",
+    "store_nbr",
+    "item_nbr",
+    "family",
+    "class"
+  ],
+  "target": "next_day_unit_sales"
+}

@@ -1,0 +1,53 @@
+{
+  "model_version": "demand-hgbr-v1",
+  "training_timestamp": "2026-12-03T15:44:50.732361+00:00",
+  "source_dataset": "Corporacion Favorita Grocery Sales Forecasting",
+  "prepared_dataset": "C:\\Users\\Yagh Chaudhary\\OneDrive\\Desktop\\P_Products\\BargainIQ\\.test-tmp\\final-suite\\test_training_artifacts_and_pr0\\processed\\prepared_sales.csv",
+  "selected_date_range": {
+    "start": "2017-01-01",
+    "end": "2017-03-01"
+  },
+  "number_of_rows": 60,
+  "number_of_series": 1,
+  "feature_list": [
+    "lag_1_sales",
+    "lag_7_sales",
+    "rolling_7_day_mean_sales",
+    "rolling_28_day_mean_sales",
+    "day_of_week",
+    "month",
+    "weekend_flag",
+    "promotion_flag",
+    "store_nbr",
+    "item_nbr",
+    "family",
+    "class"
+  ],
+  "target_name": "next_day_unit_sales",
+  "train_date_range": {
+    "start": "2017-01-01",
+    "end": "2017-02-01"
+  },
+  "test_date_range": {
+    "start": "2017-02-02",
+    "end": "2017-03-01"
+  },
+  "metrics": {
+    "baseline": {
+      "mae": 1.3775510204081634,
+      "rmse": 1.6755835326617154,
+      "wape": 0.06093432633716995
+    },
+    "ml_model": {
+      "mae": 7.638392857142857,
+      "rmse": 7.960482405855098,
+      "wape": 0.3378751974723539
+    }
+  },
+  "package_versions": {
+    "python": "3.12.10",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.9.1"
+  },
+  "responsible_use": "This model forecasts next-day demand only. It does not assess food safety, remaining shelf life, or causal price elasticity."
+}

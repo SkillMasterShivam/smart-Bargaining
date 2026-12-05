@@ -1,0 +1,12 @@
+
+> bargainiq-frontend@0.1.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+
+  VITE v5.4.21  ready in 457 ms
+
+  ➜  Local:   http://127.0.0.1:5173/
+  ➜  press h + enter to show help
+9:15:39 pm [vite] hmr update /src/App.tsx, /src/index.css, /src/pages/DashboardPage.tsx, /src/pages/InventoryPage.tsx, /src/pages/SectionPages.tsx, /src/components/BatchDetailModal.tsx, /src/components/InventoryForms.tsx
+9:15:57 pm [vite] hmr update /src/pages/SectionPages.tsx, /src/index.css
+9:16:01 pm [vite] hmr update /src/pages/SectionPages.tsx, /src/index.css

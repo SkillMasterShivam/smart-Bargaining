@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+coverage/
+
+# Environment & Secrets
+.env
+.env.local
+.env.*.local
+
+# Local Databases
+*.db
+*.sqlite
+*.sqlite3
+
+# External data and generated ML outputs (tracked test fixtures remain under tests/fixtures/)
+data/raw/favorita/
+data/processed/favorita/
+ml/artifacts/*
+!ml/artifacts/.gitkeep
+ml/reports/*
+!ml/reports/.gitkeep
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
